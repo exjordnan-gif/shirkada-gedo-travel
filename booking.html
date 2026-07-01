@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gedo Travel | Ballansashada</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary: #004aad; --secondary: #febd17; --light: #f4f7fe; --dark: #0b132b; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--light); color: #333; padding-top: 80px; }
+        header { background: var(--primary); padding: 20px 8%; display: flex; justify-content: space-between; align-items: center; position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .logo { font-size: 24px; font-weight: 800; color: white; text-transform: uppercase; }
+        .logo span { color: var(--secondary); }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 25px; }
+        nav ul li a { color: white; text-decoration: none; }
+        nav ul li a:hover, nav ul li a.active { color: var(--secondary); }
+        main { padding: 40px 8%; }
+        fieldset { border: 2px solid #eee; padding: 25px; border-radius: 15px; background: white; margin-bottom: 20px; }
+        legend { padding: 0 15px; font-weight: bold; color: var(--primary); font-size: 1.2rem; }
+        .form-group { margin-bottom: 20px; display: flex; flex-direction: column; }
+        .form-group label { margin-bottom: 8px; font-weight: 600; }
+        .form-group input, .form-group select, .form-group textarea { padding: 12px; border: 2px solid #eee; border-radius: 10px; outline: none; }
+        .radio-group, .checkbox-group { display: flex; gap: 20px; }
+        .btn-submit { width: 100%; padding: 15px; background: var(--primary); color: white; border: none; border-radius: 10px; font-size: 18px; font-weight: bold; cursor: pointer; }
+        .btn-submit:hover { background: var(--secondary); color: var(--dark); }
+        footer { background: var(--dark); color: white; padding: 30px; text-align: center; }
+    </style>
+</head>
+<body>
+    <header>
+    <div class="logo">Gedo<span>Travel</span></div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Hoyga</a></li>
+            <li><a href="gallery.html">Magaalooyinka</a></li>
+            <li><a href="booking.html" class="active">Ballansashada</a></li>
+            <li><a href="help.html">Caawinaad</a></li>
+            <li><a href="about.html">Nagu Saabsan</a></li>
+        </ul>
+    </nav>
+</header>
+    <main>
+        <form id="bookingForm">
+            <fieldset>
+                <legend>Xogta Shaqsiga ah</legend>
+                <div class="form-group"><label>Magacaaga oo Buuxa</label><input type="text" id="name" required></div>
+                <div class="form-group"><label>Telefoonka</label><input type="tel" id="phone" required></div>
+                <div class="form-group">
+                    <label>ka Bixi(from):</label>
+                    <select id="current" required>
+                        <option>Baardhere</option>
+                        <option>Garbaharey</option>
+                        <option>Dolow</option>
+                        <option>Balad-xawo</option>
+                        <option>Luuq Ganaane</option>
+                    </select>
+                    <label>usocota(to):</label>
+                    <select id="option" required>
+                        <option>Mogdisho</option>
+                        <option>Kismaayo</option>
+                        <option>Garowwe</option>
+                        <option>Bosaaso</option>
+                        <option>Hargeisa</option>
+                        <option>Beydhabo</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Jinsiga (Gender)</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="Lab" checked> Lab</label>
+                        <label><input type="radio" name="gender" value="Dheddig"> Dheddig</label>
+                    </div>
+                </div>
+            </fieldset>
+            <button type="button" onclick="sendToWhatsApp()" class="btn-submit">Gudbi Dalabka</button>
+        </form>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gedo Travel | Magaalooyinka</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary: #004aad; --secondary: #febd17; --light: #f4f7fe; --dark: #0b132b; --success: #28a745; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--light); color: #333; padding-top: 80px; }
+        header { background: var(--primary); padding: 20px 8%; display: flex; justify-content: space-between; align-items: center; position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .logo { font-size: 24px; font-weight: 800; color: white; text-transform: uppercase; }
+        .logo span { color: var(--secondary); }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 25px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: 500; }
+        nav ul li a:hover, nav ul li a.active { color: var(--secondary); }
+        main { min-height: 70vh; padding: 40px 8%; }
+        h2.section-title { text-align: center; color: var(--primary); margin-bottom: 30px; font-size: 2rem; }
+        .dest-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .dest-card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .dest-img { height: 220px; background-size: cover; background-position: center; }
+        .dest-info { padding: 20px; }
+        .price { color: var(--success); font-weight: bold; font-size: 1.2rem; }
+        .data-table { width: 100%; border-collapse: collapse; margin: 30px 0; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .data-table th, .data-table td { padding: 15px; text-align: left; border-bottom: 1px solid #eee; }
+        .data-table th { background-color: var(--primary); color: white; }
+        .data-table tbody tr:nth-child(even) { background-color: #f8f9fa; }
+        .data-table tbody tr:hover { background-color: #f1f4f9; }
+        footer { background: var(--dark); color: white; padding: 30px; text-align: center; }
+    </style>
+</head>
+<body>
+    <header>
+    <div class="logo">Gedo<span>Travel</span></div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Hoyga</a></li>
+            <li><a href="gallery.html" class="active">Magaalooyinka</a></li>
+            <li><a href="booking.html">Ballansashada</a></li>
+            <li><a href="help.html">Caawinaad</a></li>
+            <li><a href="about.html">Nagu Saabsan</a></li>
+        </ul>
+    </nav>
+</header>
+    <main>
+        <h2 class="section-title">Magaalooyinka Ugu Safarka Badan</h2>
+        <div class="dest-grid">
+            <div class="dest-card">
+                <div class="dest-img" style="background-image: url('css/images/mogadisho.jpg');"></div>
+                <div class="dest-info"><h3>Muqdisho</h3><p>Caasimada dalka iyo xarunta ganacsiga.</p></div>
+            </div>
+            <div class="dest-card">
+                <div class="dest-img" style="background-image: url('Bosaso.jpg');"></div>
+                <div class="dest-info"><h3>Bosaso</h3><p>Magaalo xeebeed qurux badan.</p></div>
+            </div>
+        </div>
+        <br><br>
+        <h2 class="section-title">Shaxda Qiimaha Duulimaadyada</h2>
+        <table class="data-table">
+            <thead>
+                <tr><th>Halkaad ka baxayso</th><th>Halkaad u socoto</th><th>Qiimaha Ticket-ka</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Garbaharey</td><td>Muqdisho</td><td class="price">$120</td></tr>
+                <tr><td>Muqdisho</td><td>Kismaayo</td><td class="price">$150</td></tr>
+            </tbody>
+        </table>
+    </main>
+    <footer><p>&copy; 2026 Gedo Travel Agency. Xuquuqda oo dhan waa dhowrantahay.</p></footer>
+</body>
+</html>
